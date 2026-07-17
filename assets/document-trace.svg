@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 640" role="img" aria-labelledby="title desc">
+  <title id="title">Mapa de trazabilidad documental</title>
+  <desc id="desc">Tres documentos conectados mediante fechas, montos y referencias.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fffefb"/>
+      <stop offset="1" stop-color="#eee9df"/>
+    </linearGradient>
+    <linearGradient id="bluePaper" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#1a4168"/>
+      <stop offset="1" stop-color="#0d2746"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="18" result="blur"/>
+      <feOffset in="blur" dy="20" result="offsetBlur"/>
+      <feFlood flood-color="#000814" flood-opacity=".38" result="shadowColor"/>
+      <feComposite in="shadowColor" in2="offsetBlur" operator="in" result="shadow"/>
+      <feMerge><feMergeNode in="shadow"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <g opacity=".5">
+    <path d="M105 124 377 85 637 181 568 465 288 532 105 124Z" fill="none" stroke="#54718d" stroke-width="1" stroke-dasharray="5 8"/>
+    <path d="M109 412 377 85M109 412l459 53M637 181 288 532" fill="none" stroke="#54718d" stroke-width="1" stroke-dasharray="4 8"/>
+  </g>
+
+  <g filter="url(#shadow)" transform="translate(65 92) rotate(-6 132 163)">
+    <rect width="264" height="326" rx="13" fill="url(#paper)"/>
+    <rect x="25" y="25" width="45" height="45" rx="7" fill="#0d2949"/>
+    <path d="M36 35h23v4h-9v17h9v4H36v-4h9V39h-9z" fill="#ddb65f"/>
+    <text x="83" y="41" fill="#142943" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">CONTRATO</text>
+    <text x="83" y="59" fill="#8b8f94" font-family="Arial, sans-serif" font-size="9">Documento A · 24 páginas</text>
+    <rect x="25" y="91" width="112" height="6" rx="3" fill="#b9b9b4"/>
+    <rect x="25" y="108" width="205" height="5" rx="2.5" fill="#d5d2ca"/>
+    <rect x="25" y="122" width="177" height="5" rx="2.5" fill="#d5d2ca"/>
+    <rect x="25" y="136" width="195" height="5" rx="2.5" fill="#d5d2ca"/>
+    <rect x="25" y="169" width="214" height="53" rx="7" fill="#f1e6c9"/>
+    <text x="39" y="189" fill="#84601d" font-family="Arial, sans-serif" font-size="8" font-weight="700">FECHA DE FIRMA</text>
+    <text x="39" y="208" fill="#172a43" font-family="Georgia, serif" font-size="16">18 · 03 · 2022</text>
+    <rect x="25" y="246" width="92" height="5" rx="2.5" fill="#d5d2ca"/>
+    <rect x="25" y="260" width="205" height="5" rx="2.5" fill="#d5d2ca"/>
+    <rect x="25" y="274" width="162" height="5" rx="2.5" fill="#d5d2ca"/>
+    <circle cx="228" cy="295" r="9" fill="#c99732"/>
+    <path d="m224 295 3 3 6-7" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g filter="url(#shadow)" transform="translate(439 98) rotate(7 125 155)">
+    <rect width="250" height="310" rx="13" fill="url(#bluePaper)" stroke="#315a7c"/>
+    <text x="27" y="42" fill="#ddb65f" font-family="Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">ESCRITURA</text>
+    <text x="27" y="61" fill="#829ab0" font-family="Arial, sans-serif" font-size="9">Documento B · Folio 014</text>
+    <path d="M27 81h196" stroke="#385b7a"/>
+    <text x="27" y="112" fill="#87a0b7" font-family="Arial, sans-serif" font-size="8" font-weight="700">ACTO DOCUMENTADO</text>
+    <rect x="27" y="127" width="153" height="6" rx="3" fill="#52718d"/>
+    <rect x="27" y="144" width="196" height="5" rx="2.5" fill="#31506d"/>
+    <rect x="27" y="159" width="170" height="5" rx="2.5" fill="#31506d"/>
+    <rect x="27" y="184" width="196" height="58" rx="7" fill="#122e4d" stroke="#c99732" stroke-opacity=".55"/>
+    <text x="42" y="205" fill="#ddb65f" font-family="Arial, sans-serif" font-size="8" font-weight="700">FECHA REFERIDA</text>
+    <text x="42" y="226" fill="#ffffff" font-family="Georgia, serif" font-size="16">21 · 03 · 2022</text>
+    <rect x="27" y="263" width="105" height="5" rx="2.5" fill="#52718d"/>
+    <rect x="27" y="278" width="179" height="5" rx="2.5" fill="#31506d"/>
+  </g>
+
+  <g filter="url(#shadow)" transform="translate(248 378) rotate(2 136 94)">
+    <rect width="272" height="188" rx="13" fill="#fffefb"/>
+    <rect width="272" height="42" rx="13" fill="#0b213e"/>
+    <rect y="31" width="272" height="11" fill="#0b213e"/>
+    <text x="22" y="27" fill="#ddb65f" font-family="Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="1.3">CRUCE DOCUMENTAL</text>
+    <text x="22" y="75" fill="#8b8f94" font-family="Arial, sans-serif" font-size="8" font-weight="700">CAMPO COMPARADO</text>
+    <text x="22" y="96" fill="#182c46" font-family="Georgia, serif" font-size="17">Fecha del acto</text>
+    <path d="M22 115h228" stroke="#e0ddd6"/>
+    <circle cx="35" cy="143" r="7" fill="#c99732"/>
+    <path d="M32 143h6" stroke="#fff" stroke-width="1.7"/>
+    <text x="54" y="147" fill="#87631b" font-family="Arial, sans-serif" font-size="10" font-weight="700">DIFERENCIA OBJETIVA · 3 DÍAS</text>
+    <text x="54" y="164" fill="#95989d" font-family="Arial, sans-serif" font-size="8">Fuentes: Contrato p. 4 / Escritura p. 7</text>
+  </g>
+
+  <g fill="#ddb65f" filter="url(#glow)">
+    <circle cx="329" cy="207" r="5"/>
+    <circle cx="470" cy="234" r="5"/>
+    <circle cx="382" cy="378" r="5"/>
+  </g>
+  <path d="M329 207C373 196 427 199 470 234M329 207c-10 74 4 126 53 171M470 234c-16 63-42 105-88 144" fill="none" stroke="#ddb65f" stroke-width="1.7" stroke-dasharray="4 5"/>
+
+  <g font-family="Arial, sans-serif" font-size="8" font-weight="700" letter-spacing="1.1">
+    <rect x="348" y="180" width="99" height="25" rx="12.5" fill="#132d4b" stroke="#49657d"/>
+    <text x="365" y="196" fill="#b7c7d4">REFERENCIA</text>
+    <rect x="293" y="293" width="83" height="25" rx="12.5" fill="#132d4b" stroke="#49657d"/>
+    <text x="313" y="309" fill="#b7c7d4">FECHA</text>
+    <rect x="427" y="310" width="83" height="25" rx="12.5" fill="#132d4b" stroke="#49657d"/>
+    <text x="446" y="326" fill="#b7c7d4">MONTO</text>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">Símbolo de Ingeniería Jurídica Documental</title>
+  <desc id="desc">Una letra I claramente definida, acompañada por nodos documentales.</desc>
+  <defs>
+    <linearGradient id="bg" x1="8" y1="5" x2="58" y2="62" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#17385d"/>
+      <stop offset="1" stop-color="#08172f"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="20" y1="10" x2="42" y2="52" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e4c46f"/>
+      <stop offset="1" stop-color="#bd8523"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="62" height="62" rx="16" fill="url(#bg)" stroke="#c99732" stroke-opacity=".55"/>
+  <path d="M19 14h23v5H33v26h9v5H19v-5h9V19h-9z" fill="url(#gold)"/>
+  <circle cx="49" cy="17" r="2.5" fill="#f2ddaa"/>
+  <circle cx="49" cy="47" r="2.5" fill="#f2ddaa"/>
+  <path d="M42 17h7M42 47h7" stroke="#d9ae55" stroke-width="1.4"/>
+</svg>
