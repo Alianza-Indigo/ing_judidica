@@ -23,7 +23,7 @@ Vercel detectará `index.html` y aplicará las reglas incluidas en `vercel.json`
 
 ## Contacto publicado
 
-- Correo: `contacto@amecrec.org`
+- Correo: `ijd@alianzaindigo.org`
 - WhatsApp: `+52 657 239 6866`
 
 ## Alcance editorial
